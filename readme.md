@@ -205,7 +205,7 @@ Rollup aims to combine these capabilities within one accessible environment.
 
 ---
 
-## 7. Planned Hardware Release — Q1 2027
+## 7. Quantum Hardware Release — Q1 2027
 
 The planned Q1 2027 hardware release represents an important milestone in the Rollup development roadmap.
 
