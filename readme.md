@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Introduction
+## 1. Introduction 
 
 Rollup is developing a new computing infrastructure designed to make quantum computing more accessible, affordable, and scalable.
 
