@@ -209,6 +209,8 @@ Rollup aims to combine these capabilities within one accessible environment.
 
 The planned Q1 2027 hardware release represents an important milestone in the Rollup development roadmap.
 
+We believe everyone should have access to the frontier of computing, which is our reasoning for a public rollout. 
+
 The intended direction is to introduce dedicated hardware that serves as the foundation for the Rollup computing ecosystem.
 
 The hardware is intended to support the integration of physical computing capabilities with the project's virtualized infrastructure.
