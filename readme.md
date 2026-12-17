@@ -4,7 +4,7 @@
 
 **Dedicated Hardware. Distributed Virtual Compute. Accessible Quantum Computing.**
 
-[Website](#) | [X](https://x.com/rollup) | [GitHub](https://github.com/rollup)
+[Website](#) | [X](https://x.com/rollup) 
 
 ---
 
